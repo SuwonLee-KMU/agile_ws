@@ -1,0 +1,3 @@
+receiver,desired_flag,sustain_s,segment_index,start_ts,end_ts,duration_s
+f9p_helical,F,1.0,0,0.347878218,15.347913504,15.000
+ohcoach_cell,F,1.0,0,-31.606597900,-17.106597900,14.500

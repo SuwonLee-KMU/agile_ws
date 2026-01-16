@@ -1,0 +1,4 @@
+receiver,desired_flag,sustain_s,samples,first_ts,last_ts,span_s,time_to_first_fix_s,first_fix_ts,total_fix_time_s,fix_fraction,num_fix_segments,num_refix_events,refix_time_mean_s,refix_time_min_s,refix_time_max_s
+f9p_helical,F,1.0,26,0.655651569,25.655836105,25.000,1.000,1.655882597,24.000,0.959991,1,0,,,
+ohcoach_cell,F,1.0,1463,-59.905605316,86.294394732,146.200,,,0.000,0.000000,0,0,,,
+pixhawk,F,1.0,255,0.786679983,26.287174225,25.500,,,0.000,0.000000,0,0,,,

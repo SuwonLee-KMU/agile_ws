@@ -1,0 +1,4 @@
+receiver,desired_flag,sustain_s,segment_index,start_ts,end_ts,duration_s
+f9p_helical,F,1.0,0,1.811595917,117.811987877,116.000
+f9p_helical,F,1.0,1,137.812045574,262.811597586,125.000
+f9p_helical,F,1.0,2,343.812081575,633.811869860,290.000

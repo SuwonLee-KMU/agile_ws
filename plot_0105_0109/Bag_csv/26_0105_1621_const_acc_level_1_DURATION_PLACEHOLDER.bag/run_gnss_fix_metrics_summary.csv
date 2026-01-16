@@ -1,0 +1,3 @@
+receiver,desired_flag,sustain_s,samples,first_ts,last_ts,span_s,time_to_first_fix_s,first_fix_ts,total_fix_time_s,fix_fraction,num_fix_segments,num_refix_events,refix_time_mean_s,refix_time_min_s,refix_time_max_s
+f9p_helical,F,1.0,22,0.000000000,21.000332832,21.000,,,0.000,0.000000,0,0,,,
+pixhawk,F,1.0,207,0.941282511,21.536265135,20.595,,,0.000,0.000000,0,0,,,
