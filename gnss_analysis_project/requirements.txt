@@ -1,0 +1,22 @@
+# GNSS Analysis Project Dependencies
+
+# Data processing
+pandas>=1.5.0
+numpy>=1.23.0
+
+# ROS2 bag parsing (without ROS installation)
+rosbags>=0.9.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Configuration
+PyYAML>=6.0
+
+# Scientific computing
+scipy>=1.10.0
+
+# Optional: Ohcoach FTG parsing
+# ohcoach-cell-tools 필요 (../ohcoach-cell-tools 경로에 위치해야 함)
+# 설치: git clone 후 Python path에 추가
+# 자세한 내용: docs/06_ftg_analysis_guide.md 참조
